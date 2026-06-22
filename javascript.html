@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button type="button"
+        onclick="document.getElementById('demo').innerHTML = Date()">Click me to display Date and Time.</button>
+        <p id="demo"></p>
+
+        <button onclick="turnOnTheLight()">Turn on The Light</button>
+        <img src="pic_bulboff.gif" alt="" id="bulb" onmouseover="turnOnTheLight()"onmouseout="turnOffTheLight()" />
+        <button onclick="turnOffTheLight()">Turn off The Light</button>
+
+        <script>
+        //  windsurf:Refactor | Explain | Generate Function comment | *
+            function turnOffTheLight() {
+                document.getElementById("bulb").src = "pic_bulboff.gif";
+            }
+
+            // windsurf: Refactor | Explain | Generate Function Comment | X
+            function turnOnTheLight() {
+                document.getElementById("bulb").src = "pic_bulbon.gif";
+            }
+
+
+            let a = 5;
+            let b = 6;
+            let c = a + b;
+            console.log(`The sum of ${a} and ${b} is ${c}`);
+        </script>    
+    </body>
+</html>

@@ -1,0 +1,56 @@
+/* External css */
+.intro {
+      color: green;
+  }  
+
+  form {
+    background-color: #f9f9f9;
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  label, p{
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+
+  input[type="radio"],
+  input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+  }
+  
+  textarea{
+    resize: vertical;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    outline:none;
+    border-color: rgb(119, 206, 119);
+  }
+
+  button{
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    border: none;
+  }
+
+  button:hover {
+    background-color: rgb(13, 97, 13);
+  }
